@@ -2,14 +2,14 @@
 
 This repository hosts the full stack for the Forget Me Not project:
 
-- `web/` – Next.js dashboard deployed on Vercel. Authenticates with Supabase, manages ESP "leaf" devices, and visualises touch events.
-- `web/firmware/esp8266` – ESP8266 sketches and documentation for the paired lamps.
-- `supabase/` (future) – check in SQL migrations or function source when you pull them down with the Supabase CLI.
+- `web/` - Next.js dashboard deployed on Vercel. Authenticates with Supabase, manages ESP "leaf" devices, and visualises touch events.
+- `firmware/esp8266` - ESP8266 sketches and documentation for the paired lamps.
+- `supabase/` (future) - check in SQL migrations or function source when you pull them down with the Supabase CLI.
 
 ## First-Time Setup
 
 1. Clone the repo locally.
-2. In the `web` directory copy `.env.example` → `.env.local` and fill in:
+2. In the `web` directory copy `.env.example` -> `.env.local` and fill in:
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
    - `NEXT_PUBLIC_TOUCH_EVENT_URL` (optional helper for the UI)
@@ -27,7 +27,7 @@ This repository hosts the full stack for the Forget Me Not project:
 ## Deploying
 
 1. Push this repo to GitHub (`Mayflymusic/Forget-me-not`).
-2. In Vercel choose "Add New Project" → import the repo → set the root directory to `web`.
+2. In Vercel choose "Add New Project" -> import the repo -> set the root directory to `web`.
 3. Configure the same Supabase environment variables in Vercel (Production + Preview).
 4. Deploy. Commits to `main` redeploy automatically.
 
@@ -35,6 +35,6 @@ Supabase already contains the tables, policies, and Edge Function you created in
 
 ## Next Steps
 
-- Extend `web/firmware/esp8266` if you add more leaves or hardware variants.
+- Extend `firmware/esp8266` if you add more leaves or hardware variants.
 - Use the Supabase CLI to pull the current schema (`supabase db pull`) so migrations live in the repo.
 - Wire up GitHub Actions for linting the web app and compiling firmware before merging to `main`.

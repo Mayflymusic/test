@@ -18,7 +18,7 @@ Browse to [http://localhost:3000](http://localhost:3000) and sign up or sign in 
 | Key | Description |
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL (`https://<project-ref>.supabase.co`) |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public anon key from Settings → API |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public anon key from Settings -> API |
 | `NEXT_PUBLIC_TOUCH_EVENT_URL` | (Optional) Fully qualified URL of the deployed `touch-event` Edge Function |
 
 When running server actions locally (insert/update/delete), make sure the Supabase policies allow the signed-in user to perform the action. The helpers use the anon key and session cookies and do **not** require the service key.
@@ -33,7 +33,7 @@ When running server actions locally (insert/update/delete), make sure the Supaba
 ## Deploying with Vercel
 
 1. Push this repo to GitHub (the root contains `web` and will be picked up by Vercel).
-2. In Vercel, choose "Add New Project" → import `Mayflymusic/Forget-me-not` → set **Root Directory** to `web`.
+2. In Vercel, choose "Add New Project" -> import `Mayflymusic/Forget-me-not` -> set **Root Directory** to `web`.
 3. Configure the environment variables above for the `Production`, `Preview`, and optional `Development` environments.
 4. Deploy. Every push to `main` will trigger a new Vercel build.
 
@@ -45,4 +45,4 @@ When running server actions locally (insert/update/delete), make sure the Supaba
 
 ### Firmware
 
-The paired lamp firmware lives in `./firmware/esp8266`. Flash those sketches to the ESP8266 devices you register through this dashboard so they publish and react to touch events correctly.
+The paired lamp firmware lives in `../firmware/esp8266`. Flash those sketches to the ESP8266 devices you register through this dashboard so they publish and react to touch events correctly.
